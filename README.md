@@ -36,9 +36,32 @@ resp = client.chat.completions.create(
 
 Claude Code and apps on the Anthropic SDK work the same way. See [Claude Code and the Anthropic SDK](https://llm.baseinteractive.com.tr/en/docs/claude-code).
 
-## Installation
+## Quickstart
 
-BaseLLM runs on Docker on a single server, or with a Helm chart on Kubernetes and OpenShift. See [Installation options](https://llm.baseinteractive.com.tr/en/docs/installation).
+BaseLLM, the AI gateway by Base Interactive, installs on a single server with Docker in about 5 minutes.
+
+1. Create an account on the [BaseLLM portal](https://llm.baseinteractive.com.tr/login) (company email).
+2. Install Docker: Docker Desktop on Windows and macOS, Docker Engine 20.10+ and Docker Compose 2.20+ on Linux.
+3. Download the package from the portal and run the Install file. It opens the setup wizard in your browser.
+4. In the wizard, choose language, license, database and admin account.
+6. Send your first request:
+
+```sh
+curl -s http://localhost:3000/api/v1/chat/completions \
+  -H "Authorization: Bearer sk-ffm-..." \
+  -H "Content-Type: application/json" \
+  -d '{"messages":[{"role":"user","content":"Hello"}]}'
+```
+
+The project picks the model, so no model name is needed. The request appears in the usage record and in **System Logs › Audit**.
+
+Requirements: Windows 10/11 (64-bit), macOS or Linux; at least 8 GB memory and 3 GB free disk.
+Kubernetes and OpenShift: [Enterprise installation](https://llm.baseinteractive.com.tr/en/docs/enterprise-installation).
+Full guide: [Install and send your first request](https://llm.baseinteractive.com.tr/en/docs/howto-evaluate) · 30-day evaluation: [evaluation form](https://llm.baseinteractive.com.tr/en/evaluation)
+
+## Examples
+
+[`examples/`](examples/) has ready-to-run clients: [curl](examples/curl.sh), [Python (OpenAI SDK)](examples/python_openai.py) and [Node.js (OpenAI SDK)](examples/node_openai.mjs).
 
 ## Links
 
