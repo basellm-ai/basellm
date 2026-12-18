@@ -57,3 +57,17 @@ curl -s http://localhost:3000/api/v1/chat/completions \
 The project picks the model, so no model name is needed. The request appears in the usage record and in **System Logs › Audit**.
 
 Requirements: Windows 10/11 (64-bit), macOS or Linux; at least 8 GB memory and 3 GB free disk.
+Kubernetes and OpenShift: [Enterprise installation](https://llm.baseinteractive.com.tr/en/docs/enterprise-installation).
+Full guide: [Install and send your first request](https://llm.baseinteractive.com.tr/en/docs/howto-evaluate) · 30-day evaluation: [evaluation form](https://llm.baseinteractive.com.tr/en/evaluation)
+
+## Examples
+
+[`examples/`](examples/) has ready-to-run clients: [curl](examples/curl.sh), [Python (OpenAI SDK)](examples/python_openai.py) and [Node.js (OpenAI SDK)](examples/node_openai.mjs).
+
+## Links
+
+- Website: https://llm.baseinteractive.com.tr
+- Product Hunt: https://www.producthunt.com/products/basellm
+- SaaSHub: https://www.saashub.com/basellm
+- Company: https://www.baseinteract.com
+- Contact: info@baseinteract.com
