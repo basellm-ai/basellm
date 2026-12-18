@@ -44,6 +44,7 @@ BaseLLM, the AI gateway by Base Interactive, installs on a single server with Do
 2. Install Docker: Docker Desktop on Windows and macOS, Docker Engine 20.10+ and Docker Compose 2.20+ on Linux.
 3. Download the package from the portal and run the Install file. It opens the setup wizard in your browser.
 4. In the wizard, choose language, license, database and admin account.
+5. Add a model provider in **Model Fleet & Gateway**, create a project in **Projects & Departments** and get its API key (`sk-ffm-...`).
 6. Send your first request:
 
 ```sh
@@ -56,17 +57,3 @@ curl -s http://localhost:3000/api/v1/chat/completions \
 The project picks the model, so no model name is needed. The request appears in the usage record and in **System Logs › Audit**.
 
 Requirements: Windows 10/11 (64-bit), macOS or Linux; at least 8 GB memory and 3 GB free disk.
-Kubernetes and OpenShift: [Enterprise installation](https://llm.baseinteractive.com.tr/en/docs/enterprise-installation).
-Full guide: [Install and send your first request](https://llm.baseinteractive.com.tr/en/docs/howto-evaluate) · 30-day evaluation: [evaluation form](https://llm.baseinteractive.com.tr/en/evaluation)
-
-## Examples
-
-[`examples/`](examples/) has ready-to-run clients: [curl](examples/curl.sh), [Python (OpenAI SDK)](examples/python_openai.py) and [Node.js (OpenAI SDK)](examples/node_openai.mjs).
-
-## Links
-
-- Website: https://llm.baseinteractive.com.tr
-- Product Hunt: https://www.producthunt.com/products/basellm
-- SaaSHub: https://www.saashub.com/basellm
-- Company: https://www.baseinteract.com
-- Contact: info@baseinteract.com
